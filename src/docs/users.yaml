@@ -1,0 +1,20 @@
+openapi: 3.0.1
+info:
+  title: API Users
+  version: 1.0.0
+
+paths:
+  /api/users:
+    get:
+      summary: Obtener usuarios
+      tags: [Users]
+      responses:
+        "200":
+          description: OK
+
+    post:
+      summary: Crear usuario
+      tags: [Users]
+      responses:
+        "200":
+          description: OK
